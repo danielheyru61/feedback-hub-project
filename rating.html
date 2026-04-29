@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FeedbackHub - Rate</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a class="navbar-brand" href="/">FeedbackHub</a>
+    <div class="navbar-spacer"></div>
+    <button class="nav-toggle">&#9776;</button>
+    <ul class="navbar-links">
+      <li><a href="/school.html" class="active">Our School</a></li>
+      <li><a href="/">Sign In</a></li>
+      <li><a href="/home.html">Dashboard</a></li>
+      <li><a href="/add.html">Add Feedback</a></li>
+      <li><a href="/rating.html">Rate</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+     
+    </ul>
+  </nav>
+
+  <main class="page">
+    <h1 class="page-title">Rate Your Experience</h1>
+    <p class="page-subtitle">Help us improve by sharing how you feel about this term.</p>
+<div class="rating-layout">
+      <div>
+        <div class="card" style="margin-bottom:2rem;">
+          <form id="rating-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="e.g. Jane Doe" required />
+                <div class="form-error" id="name-error"></div>
+              </div>
+              <div class="form-group">
+                <label for="grade">Grade</label>
+                <input type="text" id="grade" placeholder="e.g. 10th Grade" required />
+                <div class="form-error" id="grade-error"></div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>How would you rate this term?</label>
+              <div class="star-group">
+                <button type="button" class="star-btn" data-value="1">&#9733;</button>
+                <button type="button" class="star-btn" data-value="2">&#9733;</button>
+                <button type="button" class="star-btn" data-value="3">&#9733;</button>
+                <button type="button" class="star-btn" data-value="4">&#9733;</button>
+                <button type="button" class="star-btn" data-value="5">&#9733;</button>
+              </div>
+              <div class="star-label" id="star-label">Select a rating</div>
+              <div class="form-error" id="score-error"></div>
+            </div>
+            <div class="form-group">
+              <label for="comment">Comment (Optional)</label>
+              <textarea id="comment" placeholder="Any additional thoughts?" style="min-height:100px;"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full btn-lg">Submit Rating</button>
+          </form>
+        </div>
+
+        <h2 class="section-title">Recent Ratings</h2>
+        <div id="recent-ratings">
+          <div class="skeleton" style="height:80px;border-radius:12px;margin-bottom:.75rem;"></div>
+          <div class="skeleton" style="height:80px;border-radius:12px;"></div>
+        </div>
+      </div>
+
+      <div id="summary-panel" class="summary-panel">
+        <h3 style="margin-bottom:1.25rem;font-size:1rem;font-weight:700;">Current Ratings</h3>
+        <div class="summary-avg">
+          <div class="summary-avg-number">-</div>
+          <div class="summary-stars">
+            <span style="color:var(--star-off)">&#9733;</span>
+            <span style="color:var(--star-off)">&#9733;</span>
+            <span style="color:var(--star-off)">&#9733;</span>
+            <span style="color:var(--star-off)">&#9733;</span>
+            <span style="color:var(--star-off)">&#9733;</span>
+          </div>
+          <div class="summary-total">No reviews yet</div>
+        </div>
+        <div class="dist-rows"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="/js/script.js"></script>
+  <script>initRating();</script>
+</body>
+</html>

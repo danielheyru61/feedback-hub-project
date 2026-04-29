@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FeedbackHub - Dashboard</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a class="navbar-brand" href="/">FeedbackHub</a>
+    <div class="navbar-spacer"></div>
+    <button class="nav-toggle">&#9776;</button>
+    <ul class="navbar-links">
+      <li><a href="/">Sign In</a></li>
+      <li><a href="/about.html">Dashboard</a></li>
+      <li><a href="/add.html">Add Feedback</a></li>
+      <li><a href="/rating.html">Rate</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+    </ul>
+  </nav>
+
+  <main class="page">
+    <h1 class="page-title">Welcome, <span id="welcome-name">Student</span></h1>
+    <p class="page-subtitle">Here is what your peers have been saying.</p>
+
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-label">Total Feedback</div>
+        <div class="stat-value" id="stat-total">...</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Recent (7 days)</div>
+        <div class="stat-value" id="stat-recent">...</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Top Topic</div>
+        <div class="stat-value" id="stat-topic" style="font-size:1.5rem;">...</div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <a href="/add" class="btn btn-primary btn-lg">+ Share Your Thoughts</a>
+      <a href="/rating" class="btn btn-outline btn-lg">&#9733; Rate This Term</a>
+    </section>
+
+    <h2 class="section-title">Recent Feedback</h2>
+    <div class="cards-grid" id="feedback-grid">
+      <div class="skeleton" style="height:180px;border-radius:18px;"></div>
+      <div class="skeleton" style="height:180px;border-radius:18px;"></div>
+    </div>
+  </main>
+
+  <script src="/js/script.js"></script>
+  <script>initHome();</script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+{
+  "feedback": [
+    {
+      "id": 1,
+      "name": "daniel",
+      "grade": "12th Grade",
+      "message": "its good",
+      "category": "History",
+      "createdAt": "2026-04-08T14:15:38.038Z"
+    },
+    {
+      "id": 2,
+      "name": "kiba",
+      "grade": "10th Grade",
+      "message": "its verry good",
+      "category": "Extracurriculars",
+      "createdAt": "2026-04-08T14:49:00.976Z"
+    },
+    {
+      "id": 3,
+      "name": "abubeker",
+      "grade": "10th grade",
+      "message": "nice job🤞",
+      "category": "Extracurriculars",
+      "createdAt": "2026-04-08T17:13:01.902Z"
+    }
+  ],
+  "ratings": [
+    {
+      "id": 1,
+      "name": "drfsrs",
+      "grade": "12",
+      "score": 3,
+      "comment": "xrdtgdyedhg",
+      "createdAt": "2026-04-04T15:43:04.539Z"
+    },
+    {
+      "id": 2,
+      "name": "daniel",
+      "grade": "12th Grade",
+      "score": 5,
+      "comment": null,
+      "createdAt": "2026-04-08T14:16:08.698Z"
+    },
+    {
+      "id": 3,
+      "name": "kiba",
+      "grade": "10th Grade",
+      "score": 5,
+      "comment": null,
+      "createdAt": "2026-04-08T14:49:55.898Z"
+    }
+  ],
+  "nextFeedbackId": 4,
+  "nextRatingId": 4
+}

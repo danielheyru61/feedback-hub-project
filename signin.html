@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FeedbackHub - Sign In</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <a class="navbar-brand" href="/">FeedbackHub</a> 
+  
+    <div class="navbar-spacer"></div>
+    <button class="nav-toggle">&#9776;</button>
+    <ul class="navbar-links">
+      <li><a href="/school.html" class="active">Our School</a></li>
+      <li><a href="/">Sign In</a></li>
+      <li><a href="/home.html">Dashboard</a></li>
+      <li><a href="/add.html">Add Feedback</a></li>
+      <li><a href="/rating.html">Rate</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+     
+    </ul>
+  </nav>
+
+  <div class="page-centered">
+    <div class="card signin-card">
+      <div class="brand">FeedbackHub</div>
+      <div class="tagline">A quiet place to share your thoughts.</div>
+      <form id="signin-form">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="e.g. Jane Doe" required />
+        </div>
+        <div class="form-group">
+          <label for="grade">Grade Level</label>
+          <select id="grade" required>
+            <option value="" disabled selected>Select your grade</option>
+            <option>9th Grade</option>
+            <option>10th Grade</option>
+            <option>11th Grade</option>
+            <option>12th Grade</option>
+            <option>College</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full btn-lg">Enter</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="/js/script.js"></script>
+  <script>initSignIn();</script>
+</body>
+</html>
